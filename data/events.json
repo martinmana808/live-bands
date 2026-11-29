@@ -1,45 +1,5 @@
 [
   {
-    "id": "piazzollaelectronicoxnicosorin-2026-11-25-niceto",
-    "shortId": "1zlsikt",
-    "artist": "Piazzolla Electrónico x Nico Sorin",
-    "artistKey": "piazzollaelectronicoxnicosorin",
-    "date": "2026-11-25",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/piazzolla-electr-nico-x-nico-sorin-25-nov-en-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "comidaparallevar-2026-11-26-niceto",
-    "shortId": "2qlrfmc",
-    "artist": "Comida para Llevar",
-    "artistKey": "comidaparallevar",
-    "date": "2026-11-26",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/comida-para-llevar-en-buenos-aires-en-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": "6ybUCb9uQ4fd6gtIptuaYO",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178b2b5156b2fdd77a7d5bf92f8",
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
     "id": "elvecindario-2026-11-26-niceto",
     "shortId": "mgick4l",
     "artist": "El vecindario",
@@ -60,86 +20,6 @@
     "firstSeenAt": "2026-11-07"
   },
   {
-    "id": "errorvanessa-2026-11-26-niceto",
-    "shortId": "28455qy",
-    "artist": "ERROR VANESSA",
-    "artistKey": "errorvanessa",
-    "date": "2026-11-26",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/error-vanessa-presenta-indomable-en-humboldt-niceto-club"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": "AR",
-    "spotifyId": "0uF5hCCa4TNv6iFcQnRujF",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f1781b73a11449d1606b1016bb26",
-    "genres": [],
-    "firstSeenAt": "2026-10-16"
-  },
-  {
-    "id": "kilombo-2026-11-26-niceto",
-    "shortId": "13q3rbk",
-    "artist": "KILOMBO",
-    "artistKey": "kilombo",
-    "date": "2026-11-26",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/kilombo-jue-26-nov-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-25"
-  },
-  {
-    "id": "montsefredriksvabtheawang-2026-11-26-niceto",
-    "shortId": "6l57zr5",
-    "artist": "Montse • Fredrik Svabø • Thea Wang",
-    "artistKey": "montsefredriksvabtheawang",
-    "date": "2026-11-26",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/from-fjords-to-andes-tour-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "barbirecanati-2026-11-27-niceto",
-    "shortId": "1gkixf1",
-    "artist": "Barbi Recanati",
-    "artistKey": "barbirecanati",
-    "date": "2026-11-27",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/barbi-recanati-en-niceto-club"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": "AR",
-    "spotifyId": "4nwFiHgPXUpo0KgR1rZSAD",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f1788b2ab3826e79f10f2390f4fb",
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
     "id": "deerjade-2026-11-27-crobar",
     "shortId": "1z37fbk",
     "artist": "Deer Jade",
@@ -156,66 +36,6 @@
     "spotifyImage": "https://i.scdn.co/image/ab6761610000f178bc312efb21d82d38ad17c42e",
     "genres": [],
     "firstSeenAt": "2026-11-13"
-  },
-  {
-    "id": "fiestagarzn-2026-11-27-niceto",
-    "shortId": "2e6at8g",
-    "artist": "FIESTA GARZØN",
-    "artistKey": "fiestagarzn",
-    "date": "2026-11-27",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/fiesta-garz-n-en-humboldt-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-17"
-  },
-  {
-    "id": "julianelordimartinztaylafliacohete-2026-11-27-niceto",
-    "shortId": "1pth0ab",
-    "artist": "Julián Elordi + Martín Zta y la Flia Cohete",
-    "artistKey": "julianelordimartinztaylafliacohete",
-    "date": "2026-11-27",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/juli-n-elordi-mart-n-zta-y-la-flia-cohete-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-30"
-  },
-  {
-    "id": "lagrimitas-2026-11-27-niceto",
-    "shortId": "1joa9rx",
-    "artist": "LAGRIMITAS",
-    "artistKey": "lagrimitas",
-    "date": "2026-11-27",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/lagrimitas-presenta-en-vivo-su-nueva-etapa-en-humboldt-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": "AR",
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
   },
   {
     "id": "lvzsilenciosa-2026-11-27-portal",
@@ -282,66 +102,6 @@
     "firstSeenAt": "2026-11-13"
   },
   {
-    "id": "recamaraafteroffice-2026-11-27-niceto",
-    "shortId": "21cvrj9",
-    "artist": "RECámara After Office",
-    "artistKey": "recamaraafteroffice",
-    "date": "2026-11-27",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/rec-mara-after-office-27-nov-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-20"
-  },
-  {
-    "id": "aperfectcirclepuscifer-2026-11-28-buenosaires",
-    "shortId": "59nthao",
-    "artist": "A PERFECT CIRCLE + PUSCIFER",
-    "artistKey": "aperfectcirclepuscifer",
-    "date": "2026-11-28",
-    "venue": "Buenos Aires",
-    "venueKey": "buenosaires",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/a-perfect-circle"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-09-11"
-  },
-  {
-    "id": "basurapresentaciondesencillosvinodemarte-2026-11-28-niceto",
-    "shortId": "12yo3kr",
-    "artist": "Basura presentación de sencillos + Vino de marte",
-    "artistKey": "basurapresentaciondesencillosvinodemarte",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/basura-presentaci-n-de-sencillos-vino-de-marte-en-humboldt-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-08"
-  },
-  {
     "id": "beyondmadness-2026-11-28-vadenuevo",
     "shortId": "urmz91u",
     "artist": "Beyond Madness",
@@ -378,66 +138,6 @@
     "firstSeenAt": "2026-11-17"
   },
   {
-    "id": "ciclovoid-2026-11-28-niceto",
-    "shortId": "14725h5",
-    "artist": "Ciclo Void",
-    "artistKey": "ciclovoid",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/ciclo-void-en-humboldt-niceto-club"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "club69-2026-11-28-niceto",
-    "shortId": "20z029u",
-    "artist": "Club 69",
-    "artistKey": "club69",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/club-69-28-nov-en-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": "4Ca2iVBCeUfAkA9vrkmlFL",
-    "spotifyImage": "https://i.scdn.co/image/ab67616d00004851fef4573b46cf1c83cecfaf95",
-    "genres": [],
-    "firstSeenAt": "2026-11-04"
-  },
-  {
-    "id": "cosmickid-2026-11-28-operalp",
-    "shortId": "1wppvl1",
-    "artist": "COSMIC KID",
-    "artistKey": "cosmickid",
-    "date": "2026-11-28",
-    "venue": "el Teatro Ópera LP",
-    "venueKey": "operalp",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/cosmic-kid-en-el-teatro-opera-lp"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": "4JuwA35M2yrQkpOSokiH9h",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178e31e9a62b067e5200af19eb5",
-    "genres": [],
-    "firstSeenAt": "2026-09-16"
-  },
-  {
     "id": "cyclo-2026-11-28-giermusic",
     "shortId": "li5jf3s",
     "artist": "Cyclo",
@@ -456,71 +156,6 @@
     "firstSeenAt": "2026-11-13"
   },
   {
-    "id": "dominegonzalez-2026-11-28-ccnu",
-    "shortId": "1pgz85x",
-    "artist": "Dómine-González",
-    "artistKey": "dominegonzalez",
-    "date": "2026-11-28",
-    "venue": "CCNU",
-    "venueKey": "ccnu",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/domine-gonzalez-en-ccnu"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-02"
-  },
-  {
-    "id": "eslavos-2026-11-28-sanmiguel",
-    "shortId": "mv6eghw",
-    "artist": "ESLAVOS",
-    "artistKey": "eslavos",
-    "date": "2026-11-28",
-    "venue": "San Miguel",
-    "venueKey": "sanmiguel",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/eslavos-en-san-miguel-2026-11-28"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": "AR",
-    "spotifyId": "48VOFaCH5Uj3lVn1Wv9uyC",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f17809ea2c46f2f2d2ed40ea8499",
-    "genres": [
-      "rock and roll"
-    ],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "fernandocabrera-2026-11-28-cafeberlin",
-    "shortId": "yeb36ov",
-    "artist": "Fernando Cabrera",
-    "artistKey": "fernandocabrera",
-    "date": "2026-11-28",
-    "venue": "Café Berlín",
-    "venueKey": "cafeberlin",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/fernando-cabrera-hugo-fattoruso-en-cafe-berlin"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": "UY",
-    "spotifyId": "6SgzbJKexV8Ouadaaa6PVy",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f17804e3541a2c71172ed36013a5",
-    "genres": [
-      "candombe beat",
-      "singer-songwriter"
-    ],
-    "firstSeenAt": "2026-09-11"
-  },
-  {
     "id": "godsavethequeen-2026-11-28-granrex",
     "shortId": "1q6qmb9",
     "artist": "God Save The Queen",
@@ -528,98 +163,15 @@
     "date": "2026-11-28",
     "venue": "Teatro Gran Rex",
     "venueKey": "granrex",
-    "ticketUrls": [
-      "https://www.tuentrada.com/god-save-the-queen-tgr"
-    ],
+    "ticketUrls": [],
     "sources": [
-      "songkick",
-      "tuentrada"
+      "songkick"
     ],
     "country": "AR",
     "spotifyId": "440fli8dXmTUhN4ecKJEHz",
     "spotifyImage": "https://i.scdn.co/image/ab6761610000f1781e4bbcd3a4861c828200b645",
     "genres": [],
     "firstSeenAt": "2026-10-23"
-  },
-  {
-    "id": "k4os-2026-11-28-bahiablanca",
-    "shortId": "ayrk4d8",
-    "artist": "K4OS",
-    "artistKey": "k4os",
-    "date": "2026-11-28",
-    "venue": "Bahía Blanca",
-    "venueKey": "bahiablanca",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/k4os-en-bahia-blanca"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": "AR",
-    "spotifyId": "0jwhC8DIMe1p89BXvsMnYj",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178c2b84d05e2fc9000385a633a",
-    "genres": [],
-    "firstSeenAt": "2026-09-12"
-  },
-  {
-    "id": "lachanchamuda-2026-11-28-niceto",
-    "shortId": "12vreq6",
-    "artist": "La Chancha Muda",
-    "artistKey": "lachanchamuda",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/la-chancha-muda-antes-que-se-abra-el-corral-en-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": "AR",
-    "spotifyId": "3q7B22drORYGk4srVegr3T",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f1781beb947d415dc69f03f7c6c7",
-    "genres": [],
-    "firstSeenAt": "2026-10-20"
-  },
-  {
-    "id": "lucasedi-2026-11-28-niceto",
-    "shortId": "1cwbrbk",
-    "artist": "Lucas Edi",
-    "artistKey": "lucasedi",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/lucas-edi-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": "AR",
-    "spotifyId": "7nyI9tF9tEzN4g0WYbylz0",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178d81a365a9f49d03bfc446ed4",
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "maiakorosecvictoriascioli-2026-11-28-ccnu",
-    "shortId": "138ani6",
-    "artist": "Maia Korosec & Victoria Scioli",
-    "artistKey": "maiakorosecvictoriascioli",
-    "date": "2026-11-28",
-    "venue": "CCNU",
-    "venueKey": "ccnu",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/maia-korosec-victoria-scioli-en-ccnu"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-02"
   },
   {
     "id": "paraiso-2026-11-28-plata",
@@ -676,86 +228,6 @@
     "spotifyImage": null,
     "genres": [],
     "firstSeenAt": "2026-11-15"
-  },
-  {
-    "id": "quetzalchebu-2026-11-28-niceto",
-    "shortId": "1uwhorp",
-    "artist": "QUETZAL CHEBÚ",
-    "artistKey": "quetzalchebu",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/quetzal-cheb-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": "0q1YWHUByTHCnGcy6FtbE7",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178889b0fe65b85b0a7349ac78a",
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
-    "id": "reggaetonnightvolll-2026-11-28-niceto",
-    "shortId": "ac7fauv",
-    "artist": "Reggaeton Night Vol ll",
-    "artistKey": "reggaetonnightvolll",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/reggaeton-night-vol-ll-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-07"
-  },
-  {
-    "id": "selftitledxfound-2026-11-28-niceto",
-    "shortId": "13vmmhj",
-    "artist": "SELF-TITLED x FOUND",
-    "artistKey": "selftitledxfound",
-    "date": "2026-11-28",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/self-titled-techno-session-en-niceto-bar"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-03"
-  },
-  {
-    "id": "unpocoderuido-2026-11-28-hipodromoplata",
-    "shortId": "2nwt7gu",
-    "artist": "Un Poco de Ruido",
-    "artistKey": "unpocoderuido",
-    "date": "2026-11-28",
-    "venue": "el Hipódromo de La Plata",
-    "venueKey": "hipodromoplata",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/un-poco-de-ruido-en-el-hipodromo-de-la-plata"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": "2Mt2vBBEckrvXtg0JldwZ0",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178b3cf4936e79bdd3a28b09aee",
-    "genres": [],
-    "firstSeenAt": "2026-09-11"
   },
   {
     "id": "edsheeran-2026-11-29-tomasadolfoducostadium",
@@ -1487,6 +959,26 @@
     "firstSeenAt": "2026-11-20"
   },
   {
+    "id": "adios2026vonfrixlurona-2026-12-04-niceto",
+    "shortId": "16vyy04",
+    "artist": "ADIÓS 2026. VONFRIX + LUR + ONA",
+    "artistKey": "adios2026vonfrixlurona",
+    "date": "2026-12-04",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/adi-s-2026-vonfrix-lur-ona-en-niceto-bar"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": null,
+    "spotifyImage": null,
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
+  },
+  {
     "id": "alezarandpielreloj-2026-12-04-espacioroseti",
     "shortId": "1rwmezh",
     "artist": "Ale Zar and Piel Reloj",
@@ -1583,6 +1075,26 @@
       "deathgrind"
     ],
     "firstSeenAt": "2026-11-18"
+  },
+  {
+    "id": "flog3-2026-12-04-niceto",
+    "shortId": "h8kb418",
+    "artist": "FLOG3",
+    "artistKey": "flog3",
+    "date": "2026-12-04",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/flog3-hadren-es-maja-okte-ringo-galperin-y-sofia-cc-en-humboldt-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": "3kQxJh80dRJBqj8XuRXIvp",
+    "spotifyImage": "https://i.scdn.co/image/ab6761610000f17894afb21a92ebe6b90f9adce2",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "gyt-2026-12-04-cafeberlin",
@@ -1908,6 +1420,26 @@
     "spotifyImage": null,
     "genres": [],
     "firstSeenAt": "2026-11-28"
+  },
+  {
+    "id": "club69-2026-12-05-niceto",
+    "shortId": "1ed2n4b",
+    "artist": "Club 69",
+    "artistKey": "club69",
+    "date": "2026-12-05",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/club-69-en-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": "4Ca2iVBCeUfAkA9vrkmlFL",
+    "spotifyImage": "https://i.scdn.co/image/ab67616d00004851fef4573b46cf1c83cecfaf95",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "danielagostiniamigos-2026-12-05-granrex",
@@ -3104,6 +2636,26 @@
     "firstSeenAt": "2026-11-12"
   },
   {
+    "id": "lahappygroovejam-2026-12-10-niceto",
+    "shortId": "1yxdmzf",
+    "artist": "La Happy Groove Jam",
+    "artistKey": "lahappygroovejam",
+    "date": "2026-12-10",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/la-happy-groove-jam-en-niceto-bar"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": null,
+    "spotifyImage": null,
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
+  },
+  {
     "id": "mana-2026-12-10-riverplate",
     "shortId": "29q83io",
     "artist": "Maná",
@@ -3546,6 +3098,46 @@
     "firstSeenAt": "2026-10-16"
   },
   {
+    "id": "cicloroto-2026-12-12-niceto",
+    "shortId": "2r736o2",
+    "artist": "CICLO ROTO",
+    "artistKey": "cicloroto",
+    "date": "2026-12-12",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/ciclo-roto-10-dic-en-niceto-bar"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": null,
+    "spotifyImage": null,
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
+  },
+  {
+    "id": "club69-2026-12-12-niceto",
+    "shortId": "2e5yp4h",
+    "artist": "Club 69",
+    "artistKey": "club69",
+    "date": "2026-12-12",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/club-69-12-dic-en-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": "4Ca2iVBCeUfAkA9vrkmlFL",
+    "spotifyImage": "https://i.scdn.co/image/ab67616d00004851fef4573b46cf1c83cecfaf95",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
+  },
+  {
     "id": "elrelojzabalafrezza-2026-12-12-cafeberlin",
     "shortId": "8b6th3j",
     "artist": "El Reloj Zabala & Frezza",
@@ -3687,6 +3279,26 @@
       "reggaeton"
     ],
     "firstSeenAt": "2026-11-22"
+  },
+  {
+    "id": "nochepop-2026-12-12-niceto",
+    "shortId": "f7nu73f",
+    "artist": "NOCHE POP",
+    "artistKey": "nochepop",
+    "date": "2026-12-12",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/noche-pop-en-niceto-bar"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": null,
+    "spotifyImage": null,
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "supervoscierraelano-2026-12-12-niceto",
@@ -4278,6 +3890,26 @@
     "firstSeenAt": "2026-11-25"
   },
   {
+    "id": "club69-2026-12-19-niceto",
+    "shortId": "o5sciy1",
+    "artist": "Club 69",
+    "artistKey": "club69",
+    "date": "2026-12-19",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/club-69-5-dic-en-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": "4Ca2iVBCeUfAkA9vrkmlFL",
+    "spotifyImage": "https://i.scdn.co/image/ab67616d00004851fef4573b46cf1c83cecfaf95",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
+  },
+  {
     "id": "elmatoaunpoliciamotorizado-2026-12-19-hipodromoplata",
     "shortId": "9l3gjdq",
     "artist": "EL MATÓ A UN POLICÍA MOTORIZADO",
@@ -4498,6 +4130,26 @@
     "spotifyImage": null,
     "genres": [],
     "firstSeenAt": "2026-11-05"
+  },
+  {
+    "id": "club69-2026-12-26-niceto",
+    "shortId": "2go4zdr",
+    "artist": "Club 69",
+    "artistKey": "club69",
+    "date": "2026-12-26",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/club-69-27-dic-en-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": "4Ca2iVBCeUfAkA9vrkmlFL",
+    "spotifyImage": "https://i.scdn.co/image/ab67616d00004851fef4573b46cf1c83cecfaf95",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
   },
   {
     "id": "cosmicfunk-2026-12-26-cafeberlin",
@@ -5417,5 +5069,25 @@
     "spotifyImage": "https://i.scdn.co/image/ab67726900008f74282c7c7fc4d5611f12c5dd00",
     "genres": [],
     "firstSeenAt": "2026-10-26"
+  },
+  {
+    "id": "joacoburgos-2027-05-07-niceto",
+    "shortId": "251b850",
+    "artist": "Joaco Burgos",
+    "artistKey": "joacoburgos",
+    "date": "2027-05-07",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/joaco-burgos-en-niceto-club-18-a-os"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": "AR",
+    "spotifyId": "2MDvrUsi9z2CCh8p0Iqo7A",
+    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178f3341910ffdcfc1715916bf5",
+    "genres": [],
+    "firstSeenAt": "2026-11-29"
   }
 ]

@@ -1,20 +1,6 @@
 {
-  "fetchedAt": "2026-11-28",
+  "fetchedAt": "2026-11-29",
   "events": [
-    {
-      "artist": "A PERFECT CIRCLE + PUSCIFER",
-      "venue": "Buenos Aires",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/a-perfect-circle",
-      "source": "livepass"
-    },
-    {
-      "artist": "Un Poco de Ruido",
-      "venue": "el Hipódromo de La Plata",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/un-poco-de-ruido-en-el-hipodromo-de-la-plata",
-      "source": "livepass"
-    },
     {
       "artist": "LA BANDA DE CARLITOS Y EUGE QUEVEDO",
       "venue": "el Hipódromo de La Plata",
@@ -62,48 +48,6 @@
       "venue": "Café Berlín",
       "date": "2027-01-21",
       "ticketUrl": "https://livepass.com.ar/events/hilda-lizarazu-en-cafe-berlin-2027-01-21-20-45-00-0300",
-      "source": "livepass"
-    },
-    {
-      "artist": "Dómine-González",
-      "venue": "CCNU",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/domine-gonzalez-en-ccnu",
-      "source": "livepass"
-    },
-    {
-      "artist": "COSMIC KID",
-      "venue": "el Teatro Ópera LP",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/cosmic-kid-en-el-teatro-opera-lp",
-      "source": "livepass"
-    },
-    {
-      "artist": "Fernando Cabrera - Hugo Fattoruso",
-      "venue": "Café Berlín",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/fernando-cabrera-hugo-fattoruso-en-cafe-berlin",
-      "source": "livepass"
-    },
-    {
-      "artist": "ESLAVOS",
-      "venue": "San Miguel",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/eslavos-en-san-miguel-2026-11-28",
-      "source": "livepass"
-    },
-    {
-      "artist": "K4OS",
-      "venue": "Bahía Blanca",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/k4os-en-bahia-blanca",
-      "source": "livepass"
-    },
-    {
-      "artist": "Maia Korosec & Victoria Scioli",
-      "venue": "CCNU",
-      "date": "2026-11-28",
-      "ticketUrl": "https://livepass.com.ar/events/maia-korosec-victoria-scioli-en-ccnu",
       "source": "livepass"
     },
     {
