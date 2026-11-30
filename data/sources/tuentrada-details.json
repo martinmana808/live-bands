@@ -43,23 +43,6 @@
       }
     ]
   },
-  "paraiso-elplata": {
-    "fetchedAt": "2026-11-24",
-    "sessions": [
-      {
-        "date": "2026-11-28",
-        "venue": "Teatro El Plata",
-        "city": "Buenos Aires",
-        "name": "Paraiso"
-      },
-      {
-        "date": "2026-11-29",
-        "venue": "Teatro El Plata",
-        "city": "Buenos Aires",
-        "name": "Paraiso"
-      }
-    ]
-  },
   "lauchas-eternas-tgr": {
     "fetchedAt": "2026-11-20",
     "sessions": [
@@ -68,6 +51,17 @@
         "venue": "Teatro Gran Rex",
         "city": "Buenos Aires",
         "name": "Luchas Eternas La Despedida"
+      }
+    ]
+  },
+  "la-misa-tgr": {
+    "fetchedAt": "2026-11-25",
+    "sessions": [
+      {
+        "date": "2026-12-04",
+        "venue": "Teatro Gran Rex",
+        "city": "Buenos Aires",
+        "name": "La Misa"
       }
     ]
   },
@@ -139,7 +133,7 @@
     ]
   },
   "babasonicos-amr": {
-    "fetchedAt": "2026-11-15",
+    "fetchedAt": "2026-11-30",
     "sessions": [
       {
         "date": "2026-12-11",
@@ -171,17 +165,6 @@
       }
     ]
   },
-  "la-misa-tgr": {
-    "fetchedAt": "2026-11-25",
-    "sessions": [
-      {
-        "date": "2026-12-04",
-        "venue": "Teatro Gran Rex",
-        "city": "Buenos Aires",
-        "name": "La Misa"
-      }
-    ]
-  },
   "daniel-agostini-amigos-tgr": {
     "fetchedAt": "2026-11-29",
     "sessions": [
@@ -193,14 +176,20 @@
       }
     ]
   },
-  "alejandro-veliz-tco": {
-    "fetchedAt": "2026-11-27",
+  "calle-angosta-rock": {
+    "fetchedAt": "2026-11-30",
     "sessions": [
       {
-        "date": "2026-12-12",
-        "venue": "Teatro Colonial",
-        "city": "Avellaneda",
-        "name": "Alejandro Veliz"
+        "date": "2026-12-04",
+        "venue": "Anfiteatro Calle Angosta",
+        "city": "Villa Mercedes",
+        "name": "Calle Angosta Rock"
+      },
+      {
+        "date": "2026-12-05",
+        "venue": "Anfiteatro Calle Angosta",
+        "city": "Villa Mercedes",
+        "name": "Calle Angosta Rock"
       }
     ]
   }

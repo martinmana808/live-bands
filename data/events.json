@@ -174,26 +174,6 @@
     "firstSeenAt": "2026-10-23"
   },
   {
-    "id": "paraiso-2026-11-28-plata",
-    "shortId": "12wracw",
-    "artist": "Paraiso",
-    "artistKey": "paraiso",
-    "date": "2026-11-28",
-    "venue": "Teatro El Plata",
-    "venueKey": "plata",
-    "ticketUrls": [
-      "https://www.tuentrada.com/paraiso-elplata"
-    ],
-    "sources": [
-      "tuentrada"
-    ],
-    "country": null,
-    "spotifyId": "7JMLVvVLIcI4VVHm8m1dPj",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178b447d3173b2c95d27e21d855",
-    "genres": [],
-    "firstSeenAt": "2026-11-24"
-  },
-  {
     "id": "patobenitez-2026-11-28-villacrespo",
     "shortId": "1bxvd3q",
     "artist": "Pato Benitez",
@@ -252,133 +232,6 @@
     "firstSeenAt": "2026-11-15"
   },
   {
-    "id": "edsheeran-2026-11-29-huracan",
-    "shortId": "1fj1z7d",
-    "artist": "ED SHEERAN",
-    "artistKey": "edsheeran",
-    "date": "2026-11-29",
-    "venue": "Huracán",
-    "venueKey": "huracan",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/ed-sheeran-en-huracan"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": "GB",
-    "spotifyId": "6eUKZXaKkcviH0Ku9w2n3V",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178d55c95ad400aed87da52daec",
-    "genres": [
-      "pop",
-      "folk pop",
-      "dance-pop"
-    ],
-    "firstSeenAt": "2026-09-11"
-  },
-  {
-    "id": "fernandocabrera-2026-11-29-cafeberlin",
-    "shortId": "20f9f4e",
-    "artist": "Fernando Cabrera",
-    "artistKey": "fernandocabrera",
-    "date": "2026-11-29",
-    "venue": "Café Berlín",
-    "venueKey": "cafeberlin",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/fernando-cabrera-hugo-fattoruso-en-cafe-berlin-2026-11-29-20-45-00-0300"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": "UY",
-    "spotifyId": "6SgzbJKexV8Ouadaaa6PVy",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f17804e3541a2c71172ed36013a5",
-    "genres": [
-      "candombe beat",
-      "singer-songwriter"
-    ],
-    "firstSeenAt": "2026-10-14"
-  },
-  {
-    "id": "festivalpardodaskate-2026-11-29-niceto",
-    "shortId": "1vuzhd1",
-    "artist": "FESTIVAL PARDO: DA SKATE",
-    "artistKey": "festivalpardodaskate",
-    "date": "2026-11-29",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/festival-pardo-da-skate-en-en-humboldt-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-10-28"
-  },
-  {
-    "id": "laraxxet-2026-11-29-niceto",
-    "shortId": "13rz1mj",
-    "artist": "La Raxxet",
-    "artistKey": "laraxxet",
-    "date": "2026-11-29",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/la-raxxet-29-nov-en-niceto-club-18-a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-07"
-  },
-  {
-    "id": "laraficheraandresmartinez-2026-11-29-ccnu",
-    "shortId": "1tmfh4d",
-    "artist": "Lara Fichera & Andrés Martínez",
-    "artistKey": "laraficheraandresmartinez",
-    "date": "2026-11-29",
-    "venue": "CCNU",
-    "venueKey": "ccnu",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/lara-fichera-andres-martinez-en-ccnu"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-02"
-  },
-  {
-    "id": "lauta-2026-11-29-niceto",
-    "shortId": "yhl5af8",
-    "artist": "LAUTA",
-    "artistKey": "lauta",
-    "date": "2026-11-29",
-    "venue": "Niceto Club",
-    "venueKey": "niceto",
-    "ticketUrls": [
-      "https://venti.live/evento/lauta-29-nov-en-niceto-club-18a-os"
-    ],
-    "sources": [
-      "niceto"
-    ],
-    "country": null,
-    "spotifyId": "5ELYwDwhy00ecTXhfsKWci",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178e601649883bf5b2a6088ba4c",
-    "genres": [],
-    "firstSeenAt": "2026-10-15"
-  },
-  {
     "id": "nanndos-2026-11-29-liverpool",
     "shortId": "2d4o77m",
     "artist": "Nanndos",
@@ -395,46 +248,6 @@
     "spotifyImage": "https://i.scdn.co/image/ab6761610000f178c4e7045a742dd0f1839165e1",
     "genres": [],
     "firstSeenAt": "2026-11-15"
-  },
-  {
-    "id": "paraiso-2026-11-29-plata",
-    "shortId": "25ode3c",
-    "artist": "Paraiso",
-    "artistKey": "paraiso",
-    "date": "2026-11-29",
-    "venue": "Teatro El Plata",
-    "venueKey": "plata",
-    "ticketUrls": [
-      "https://www.tuentrada.com/paraiso-elplata"
-    ],
-    "sources": [
-      "tuentrada"
-    ],
-    "country": null,
-    "spotifyId": "7JMLVvVLIcI4VVHm8m1dPj",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178b447d3173b2c95d27e21d855",
-    "genres": [],
-    "firstSeenAt": "2026-11-24"
-  },
-  {
-    "id": "pellicanjazzduo-2026-11-29-ccnu",
-    "shortId": "1nz3rtm",
-    "artist": "PELLICAN JAZZ DUO",
-    "artistKey": "pellicanjazzduo",
-    "date": "2026-11-29",
-    "venue": "CCNU",
-    "venueKey": "ccnu",
-    "ticketUrls": [
-      "https://livepass.com.ar/events/pellican-jazz-duo-en-ccnu"
-    ],
-    "sources": [
-      "livepass"
-    ],
-    "country": null,
-    "spotifyId": null,
-    "spotifyImage": null,
-    "genres": [],
-    "firstSeenAt": "2026-11-02"
   },
   {
     "id": "emba-2026-11-30-cafeberlin",
@@ -3058,26 +2871,6 @@
     "firstSeenAt": "2026-11-18"
   },
   {
-    "id": "alejandroveliz-2026-12-12-colonial",
-    "shortId": "26sa85p",
-    "artist": "Alejandro Veliz",
-    "artistKey": "alejandroveliz",
-    "date": "2026-12-12",
-    "venue": "Teatro Colonial",
-    "venueKey": "colonial",
-    "ticketUrls": [
-      "https://www.tuentrada.com/alejandro-veliz-tco"
-    ],
-    "sources": [
-      "tuentrada"
-    ],
-    "country": null,
-    "spotifyId": "3GjEEA3JmWl9Q2FA8lBh5k",
-    "spotifyImage": "https://i.scdn.co/image/ab6761610000f178bbc100c2d58b1a0898d3531d",
-    "genres": [],
-    "firstSeenAt": "2026-11-27"
-  },
-  {
     "id": "arielzurdoaraoz-2026-12-12-cafeberlin",
     "shortId": "29rqnr7",
     "artist": "Ariel “Zurdo” Araoz",
@@ -4192,6 +3985,28 @@
     "firstSeenAt": "2026-11-21"
   },
   {
+    "id": "eslavos-2026-12-26-requilmes",
+    "shortId": "1yva39g",
+    "artist": "ESLAVOS",
+    "artistKey": "eslavos",
+    "date": "2026-12-26",
+    "venue": "Club Re Quilmes",
+    "venueKey": "requilmes",
+    "ticketUrls": [
+      "https://livepass.com.ar/events/eslavos-en-club-re-quilmes"
+    ],
+    "sources": [
+      "livepass"
+    ],
+    "country": "AR",
+    "spotifyId": "48VOFaCH5Uj3lVn1Wv9uyC",
+    "spotifyImage": "https://i.scdn.co/image/ab6761610000f17809ea2c46f2f2d2ed40ea8499",
+    "genres": [
+      "rock and roll"
+    ],
+    "firstSeenAt": "2026-11-30"
+  },
+  {
     "id": "eternainocencia-2026-12-26-sanmiguel",
     "shortId": "2400wqq",
     "artist": "ETERNA INOCENCIA",
@@ -4676,6 +4491,26 @@
     "spotifyImage": null,
     "genres": [],
     "firstSeenAt": "2026-11-24"
+  },
+  {
+    "id": "glitchpop-2027-01-29-niceto",
+    "shortId": "19u0vhe",
+    "artist": "GLITCH POP",
+    "artistKey": "glitchpop",
+    "date": "2027-01-29",
+    "venue": "Niceto Club",
+    "venueKey": "niceto",
+    "ticketUrls": [
+      "https://venti.live/evento/glitch-pop-en-niceto-bar"
+    ],
+    "sources": [
+      "niceto"
+    ],
+    "country": null,
+    "spotifyId": null,
+    "spotifyImage": null,
+    "genres": [],
+    "firstSeenAt": "2026-11-30"
   },
   {
     "id": "nadialarchermarcelodellamea-2027-02-11-cafeberlin",
